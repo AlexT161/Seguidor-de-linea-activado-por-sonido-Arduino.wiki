@@ -1,1 +1,0 @@
-# Seguidor de línea activado por sonido
